@@ -1,0 +1,166 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:Poppins,sans-serif;
+background:#e9a2ddb2;
+color:#333;
+overflow-x:hidden;
+}
+
+/* Social */
+.social-top{
+position:fixed;
+top:20px;
+right:30px;
+display:flex;
+gap:15px;
+z-index:999;
+}
+
+.social-top a{
+width:45px;
+height:45px;
+background:#7c186e;
+color:white;
+border-radius:50%;
+display:flex;
+align-items:center;
+justify-content:center;
+transition:.4s;
+}
+
+.social-top a:hover{
+transform:scale(1.2) rotate(10deg);
+background:#bfa27a;
+}
+
+/* Header */
+header{
+height:72vh;
+background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.3)),url("doit.jpg") center/cover;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+color:rgb(255, 255, 255);
+}
+
+.logo{
+
+margin-top: auto;
+length: 200px;
+width: 200px;
+animation:float 4s ease-in-out infinite;
+}
+
+h1{
+font-family:Playfair Display;
+font-size:60px;
+margin:20px 0;
+letter-spacing:3px;
+}
+
+/* Button */
+.btn{
+padding:14px 40px;
+background:#bfa27a;
+color:white;
+text-decoration:none;
+border-radius:40px;
+transition:.4s;
+display:inline-block;
+}
+
+.btn:hover{
+background:#000;
+transform:scale(1.1);
+}
+
+/* Pulse animation */
+.pulse{
+animation:pulse 2s infinite;
+}
+
+/* Sections */
+section{
+padding:80px 12%;
+}
+
+h2{
+text-align:center;
+font-family:Playfair Display;
+font-size:42px;
+margin-bottom:40px;
+}
+
+/* Gallery */
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(100px,1fr));
+gap:20px;
+}
+
+.gallery img{
+width:100%;
+border-radius:15px;
+transition:.6s;
+}
+
+.gallery img:hover{
+transform:scale(1.1) rotate(2deg);
+}
+
+/* Contact */
+.contact-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:40px;
+text-align:center;
+}
+
+/* Footer */
+footer{
+background:#111;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+/* Animations */
+
+@keyframes float{
+0%{transform:translateY(0)}
+50%{transform:translateY(-15px)}
+100%{transform:translateY(0)}
+}
+
+@keyframes pulse{
+0%{box-shadow:0 0 0 0 rgba(191,162,122,.7)}
+70%{box-shadow:0 0 0 20px rgba(191,162,122,0)}
+100%{box-shadow:0 0 0 0 rgba(191,162,122,0)}
+}
+
+/* Scroll reveal */
+.reveal{
+opacity:0;
+transform:translateY(80px);
+transition:1s ease;
+}
+
+.reveal.active{
+opacity:1;
+transform:translateY(0);
+}
+
+.fade-in{
+animation:fadeIn 2s ease forwards;
+}
+
+@keyframes fadeIn{
+from{opacity:0; transform:translateY(50px);}
+to{opacity:1; transform:translateY(0);}
+}
